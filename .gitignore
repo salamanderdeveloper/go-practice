@@ -1,0 +1,17 @@
+# Binaries
+server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# OS specific files
+.DS_Store
+Thumbs.db
